@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zeiterfassung</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+
+<body>
+
+<h1>Zeiterfassung</h1>
+<div class="container">
+
+<h2>Arbeitszeit eintragen</h2>
+
+<!-- Datum -->
+<label>Datum</label>
+<input type="date" id="datum"><br><br>
+
+<!-- Arbeitsbeginn & Feierabend -->
+<div class="row">
+    <div>
+        <label>Arbeitsbeginn</label><br>
+        <input type="time" id="start">
+    </div>
+    <div>
+        <label>Feierabend</label><br>
+        <input type="time" id="ende">
+    </div>
+</div><br>
+
+<!-- Unterbrechungen -->
+<h3>Unterbrechungen</h3>
+<div id="unterbrechungenContainer"></div>
+<button id="addPause">+ Unterbrechung hinzufügen</button><br><br>
+
+<!-- Berechnen -->
+<button id="berechnen">Arbeitszeit speichern</button>
+<p id="status">Noch keine Berechnung</p>
+
+<h2>Arbeitszeiten</h2>
+<ul id="liste"></ul>
+
+<button id="exportPdf">Wöchentliche PDF erstellen</button>
+<button id="clearDaten">Daten löschen</button>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
